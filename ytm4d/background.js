@@ -48,7 +48,8 @@ chrome.runtime.onInstalled.addListener(() => {
         }]
       },
       condition: {
-        urlFilter: "youtube.com",
+        requestDomains: ["youtube.com", "www.youtube.com", "m.youtube.com"],
+        excludedRequestDomains: ["music.youtube.com"],
         resourceTypes: ["main_frame", "sub_frame", "stylesheet", "script", "image", "font", "object", "xmlhttprequest", "ping", "csp_report", "media", "websocket", "other"]
       }
     }]
